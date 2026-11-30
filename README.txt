@@ -1,0 +1,3 @@
+Forbes Wealth Management website. Open index.html in a browser. Edit page HTML to update text; edit styles.css for visual styling. Green theme: #1F413E. Stock images load from Unsplash. Privacy content is reproduced from supplied document and requires legal/operational verification, including company names, cookies, hosting and processors. Contact details and professional photo are placeholders. Professional guide download links need actual PDF files. No working contact form or cookie tracking is installed.
+
+Brand images: assets/BannerImageResize.jpg is the home hero; assets/Forbes_logo-01.png is the navigation and footer logo.
